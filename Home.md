@@ -2,4 +2,4 @@
 
 [Installing JBH (Jekyll Blog Helper)](#)
 
-[Installing RSync on Windows](/Installing-RSync-on-Windows)
+[Installing RSync on Windows](Installing-RSync-on-Windows)
