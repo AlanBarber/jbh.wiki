@@ -17,6 +17,7 @@ Copy the following four files from the MinGW MSys bin folder "_C:\MinGW\msys\1.0
  - msys-iconv-2.dll
  - msys-intl-8.dll
  - msys-popt-0.dll
+ - msys-1.0.dll
  - rsync.exe
 
 Once you have copied the files you can delete the entire MinGW install folder if you do not need it anymore.
