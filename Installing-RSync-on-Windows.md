@@ -1,3 +1,9 @@
+_NOTE: While this method does work, it should be considered deprecated._
+
+_I suggest all Windows 10 users move to use the [Bash on Ubuntu on Windows](https://msdn.microsoft.com/en-us/commandline/wsl/install-win10) tool to run Jekyll and manage your blog with JBH!_
+
+----
+
 If you are using JBH on Windows with Msysgit aka Git Bash you will find that your only publish option is SCP (Secure Copy). Msysgit does not include RSync as part of the install but it's very easy to install.
 
 ### Step One
